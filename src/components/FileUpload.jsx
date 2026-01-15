@@ -22,7 +22,7 @@ const FileUpload = ({ onUpload }) => {
       type="file"
       onChange={handleChange}
       className="text-sm file:mr-2 file:px-3 file:py-1 file:rounded 
-                 file:border file:bg-gray-100 hover:file:bg-gray-200 cursor-pointer"
+                 file:border file:bg-gray-100 hover:file:bg-gray-400 cursor-pointer"
     />
   );
 };
