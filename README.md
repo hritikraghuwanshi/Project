@@ -29,3 +29,70 @@ This project was created as part of an interview assignment to demonstrate front
 
 ## 📁 Project Structure
 
+src/
+│
+├── App.jsx
+│ └── Root component
+│ - Handles page layout
+│ - Passes data to DataTable component
+│
+├── main.jsx
+│ └── Entry point of the React application
+│ - Renders App component into the DOM
+│
+├── index.css
+│ └── Global styles
+│ - Tailwind CSS directives
+│
+├── components/
+│ │
+│ ├── DataTable.jsx
+│ │ └── Core table component
+│ │ - Column definitions
+│ │ - Sorting logic
+│ │ - Pagination logic
+│ │ - Search and filters
+│ │
+│ └── FileUpload.jsx
+│ └── Reusable file upload component
+│ - File type validation
+│ - File size validation (max 5MB)
+│
+├── data/
+│ └── mockData.js
+│ └── Mock data used to populate the table
+│
+└── index.html
+└── HTML template used by Vite
+
+
+---
+
+## ⚙️ How to Run the Project Locally
+
+### ✅ Prerequisites
+
+- Node.js (version 16 or above)
+- npm (comes with Node.js)
+
+---
+
+### ▶️ Steps to Run
+
+#### 1️⃣ Clone the project
+```bash
+git clone <repository-url>
+
+### Step 2
+cd react-data-table
+
+### Step 3
+npm install
+
+### step 4 
+npm run dev
+
+### step 5
+http://localhost:5173
+
+
