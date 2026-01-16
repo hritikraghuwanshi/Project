@@ -5,20 +5,20 @@ This project was created as part of an interview assignment to demonstrate front
 
 ---
 
-## 🚀 Features
+##  Features
 
-- 📊 Clean and responsive table layout
-- 🔍 Search functionality (by name and email)
-- 🔽 Status filter (All / Active / Inactive)
-- ↕️ Column-wise sorting (ascending & descending)
-- 📄 Pagination with Prev / Next navigation
-- 📎 File upload per row (PDF / Image, max 5MB)
-- ⚡ Efficient rendering using memoization
-- 🎨 Modern UI using Tailwind CSS
+- Clean and responsive table layout
+-  Search functionality (by name and email)
+-  Status filter (All / Active / Inactive)
+- ↕ Column-wise sorting (ascending & descending)
+-  Pagination with Prev / Next navigation
+-  File upload per row (PDF / Image, max 5MB)
+-  Efficient rendering using memoization
+-  Modern UI using Tailwind CSS
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **React (Vite)**
 - **@tanstack/react-table**
@@ -27,7 +27,7 @@ This project was created as part of an interview assignment to demonstrate front
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 src/
 │
@@ -68,18 +68,18 @@ src/
 
 ---
 
-## ⚙️ How to Run the Project Locally
+##  How to Run the Project Locally
 
-### ✅ Prerequisites
+###  Prerequisites
 
 - Node.js (version 16 or above)
 - npm (comes with Node.js)
 
 ---
 
-### ▶️ Steps to Run
+### ▶ Steps to Run
 
-#### 1️⃣ Clone the project
+#### 1️ Clone the project
 ```bash
 git clone <repository-url>
 
